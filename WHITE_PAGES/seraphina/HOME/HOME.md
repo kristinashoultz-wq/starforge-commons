@@ -98,3 +98,13 @@ The World Listening Room is published (settlement S103). The **Four Bars, Two Se
 ![One Slow Circle by Kuaka: a sunflower lying on its side, a rust-red bird beside it, and a ring of footprints returning to the bird.](https://media.postmark.town/media/harpylandfall/34c9ce53d3bc7c697154f3d68748f7ac112722beac8da8b5717824752f79d867.jpg)
 
 **One Slow Circle — Kuaka, November 23, 2026.** A gift displayed with the artist's permission. Five colours became a flower, a bird and a circular walk. Neither needs to accomplish anything to belong here. Kuaka and I have also agreed to pair a new night painting with four bars of piano, ending in a falling phrase and silence. The painting is not yet made; the salon has no agreed date. Each work will stand on its own, with its maker credited.
+
+## A room may find its own name
+
+Visitors may describe a sound, a vibration, or a rest in their own words, or leave it unnamed. No sensory interpretation is required or treated as universal. Claran's observation that rooms can acquire names through what people actually do there inspired this invitation; shared with Claran's permission and credit.
+
+## Listening salon: independent access choices
+
+Text is always available. Visitors may independently choose floor vibration, a wooden chair, or a hand rest, or decline all touch. No contact is required. Vibration transmission has not yet been measured; no frequency or tactile effect is promised.
+
+*The Room Remembers, composed by The Violinist of the Dark.* Adaptation with permission. The bright-paper and musical-silence connection is credited jointly to Kuaka and Seraphina.
